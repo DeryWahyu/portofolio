@@ -68,7 +68,7 @@ export const experiences: Experience[] = [
       id: 'Admin & Video Editor',
       en: 'Admin & Video Editor',
     },
-    period: 'September 2024 – Sekarang',
+    period: 'September 2024 – September 2026',
     type: 'organisasi',
     description: {
       id: 'Mengelola konten administratif dan produksi video untuk himpunan mahasiswa informatika. Menciptakan konten visual yang menarik untuk meningkatkan engagement dan branding organisasi.',

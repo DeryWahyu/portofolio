@@ -81,7 +81,7 @@ export function Hero() {
                 <ArrowUpRight size={19} aria-hidden="true" />
               </a>
               <a
-                href="/cv/CV DERY - Hardvard Style.pdf"
+                href="/cv/CV DERY - Hardvard Style New.pdf"
                 download="CV_Dery_Wahyu_Perdana.pdf"
                 className={styles.cvLink}
               >
