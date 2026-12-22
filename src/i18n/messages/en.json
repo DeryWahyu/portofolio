@@ -6,6 +6,7 @@
     "projects": "Projects",
     "skills": "Skills",
     "experience": "Experience",
+    "awards": "Awards",
     "certifications": "Certifications",
     "contact": "Contact",
     "menu_title": "Navigation",
@@ -71,6 +72,14 @@
     "view_certificate": "View Certificate",
     "close_certificate": "Close certificate viewer",
     "loading_certificate": "Loading certificate image…"
+  },
+  "awards": {
+    "title": "Awards",
+    "subtitle": "Achievements in competitions and project development",
+    "role": "My role",
+    "view": "View award",
+    "close": "Close award preview",
+    "loading": "Loading award image…"
   },
   "certifications": {
     "title": "Certifications",

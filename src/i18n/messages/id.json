@@ -6,6 +6,7 @@
     "projects": "Proyek",
     "skills": "Keahlian",
     "experience": "Pengalaman",
+    "awards": "Penghargaan",
     "certifications": "Sertifikasi",
     "contact": "Kontak",
     "menu_title": "Navigasi",
@@ -71,6 +72,14 @@
     "view_certificate": "Lihat Sertifikat",
     "close_certificate": "Tutup tampilan sertifikat",
     "loading_certificate": "Memuat gambar sertifikat…"
+  },
+  "awards": {
+    "title": "Penghargaan",
+    "subtitle": "Pencapaian dalam kompetisi dan pengembangan karya",
+    "role": "Peran saya",
+    "view": "Lihat penghargaan",
+    "close": "Tutup tampilan penghargaan",
+    "loading": "Memuat gambar penghargaan…"
   },
   "certifications": {
     "title": "Sertifikasi",

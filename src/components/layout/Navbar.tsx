@@ -2,7 +2,7 @@
 
 import { useState, useEffect, useRef } from 'react';
 import { useLocale, useTranslations } from 'next-intl';
-import { ArrowRight, ArrowUpRight, Award, BriefcaseBusiness, FolderCode, House, Languages, Layers, Menu, Send, UserRound, X } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, Award, BriefcaseBusiness, FolderCode, House, Languages, Layers, Menu, Send, Trophy, UserRound, X } from 'lucide-react';
 import { useRouter, usePathname } from '@/i18n/routing';
 import { useActiveSection } from '@/hooks/useActiveSection';
 import styles from './Navbar.module.css';
@@ -13,6 +13,7 @@ const NAV_ITEMS = [
   { id: 'projects', icon: FolderCode },
   { id: 'skills', icon: Layers },
   { id: 'experience', icon: BriefcaseBusiness },
+  { id: 'awards', icon: Trophy },
   { id: 'certifications', icon: Award },
   { id: 'contact', icon: Send },
 ];

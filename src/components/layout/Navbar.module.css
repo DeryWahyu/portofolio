@@ -228,11 +228,7 @@
 }
 
 .mobileMenuLink.mobileContact {
-  grid-column: 1 / -1;
-  flex-direction: row;
-  align-items: center;
-  justify-content: flex-start;
-  min-height: 56px;
+  position: relative;
   border-color: transparent;
   background: linear-gradient(135deg, var(--color-primary), var(--color-primary-hover));
   color: #ffffff;
@@ -243,7 +239,9 @@
 }
 
 .mobileContact > svg:last-child {
-  margin-left: auto;
+  position: absolute;
+  top: 14px;
+  right: 14px;
 }
 
 .mobileLanguage {
@@ -290,7 +288,7 @@
   .navLinks {
     display: flex;
     align-items: center;
-    gap: 20px;
+    gap: clamp(10px, 1.4vw, 20px);
   }
 }
 

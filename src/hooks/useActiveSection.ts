@@ -20,7 +20,7 @@ export function useActiveSection(sectionIds: string[], offset = 100) {
     for (const sectionId of sectionIds) {
       const element = document.getElementById(sectionId);
       if (element) {
-        const top = element.offsetTop;
+        const top = element.getBoundingClientRect().top + window.scrollY;
         const height = element.offsetHeight;
 
         if (scrollPosition >= top && scrollPosition < top + height) {
