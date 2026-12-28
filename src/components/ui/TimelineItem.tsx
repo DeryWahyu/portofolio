@@ -20,19 +20,19 @@ export default function TimelineItem({
 }: TimelineItemProps) {
   return (
     <AnimateOnScroll
-      variant={index % 2 === 0 ? 'slideLeft' : 'slideRight'}
-      delay={index * 0.15}
-      className={`${styles.item} ${isLast ? styles.isLast : ''} ${index % 2 !== 0 ? styles.alternate : ''}`}
+      variant="fadeUp"
+      delay={index * 0.12}
+      className={`${styles.item} ${isLast ? styles.isLast : ''}`}
     >
-      <div className={styles.line}>
+      <div className={styles.line} aria-hidden="true">
         <span className={styles.dot} />
-        {!isLast && <span className={styles.connector} />}
       </div>
-      <div className={styles.card}>
+      {!isLast && <span className={styles.connector} aria-hidden="true" />}
+      <article className={styles.card}>
         <span className={styles.year}>{year}</span>
-        <h3 className={styles.title}>{title}</h3>
+        <h4 className={styles.title}>{title}</h4>
         <p className={styles.institution}>{institution}</p>
-      </div>
+      </article>
     </AnimateOnScroll>
   );
 }

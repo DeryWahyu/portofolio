@@ -19,7 +19,7 @@ export function About() {
         },
         {
           year: '2020 – 2023',
-          title: 'SMK Jurusan Multimedia',
+          title: 'Multimedia',
           institution: 'SMK Negeri 1 Gading Rejo',
         },
       ]
@@ -31,7 +31,7 @@ export function About() {
         },
         {
           year: '2020 – 2023',
-          title: 'Vocational High School (Multimedia)',
+          title: 'Multimedia',
           institution: 'SMK Negeri 1 Gading Rejo',
         },
       ];
