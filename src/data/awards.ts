@@ -3,6 +3,7 @@ type LocalizedText = { id: string; en: string };
 export interface Award {
   id: string;
   title: string;
+  level: 'national' | 'regional';
   achievement: LocalizedText;
   description: LocalizedText;
   role: string;
@@ -16,6 +17,7 @@ export const awards: Award[] = [
   {
     id: 'gamblock-ai',
     title: 'Gamblock-AI',
+    level: 'national',
     achievement: {
       id: 'Pendanaan PKM-KC 2026',
       en: 'PKM-KC Funding 2026',
@@ -36,6 +38,7 @@ export const awards: Award[] = [
   {
     id: 'himatic',
     title: 'Himatic — Web Development',
+    level: 'regional',
     achievement: {
       id: 'Juara 2',
       en: '2nd Place',
@@ -51,6 +54,27 @@ export const awards: Award[] = [
     alt: {
       id: 'Foto penyerahan penghargaan juara 2 Web Development Himatic',
       en: 'Himatic Web Development second-place award presentation',
+    },
+  },
+  {
+    id: 'mit-week',
+    title: 'MIT-Week 2026 — Web Development',
+    level: 'national',
+    achievement: {
+      id: 'Juara 2',
+      en: '2nd Place',
+    },
+    description: {
+      id: 'Meraih juara 2 dalam kompetisi Web Development pada Mulawarman Informatics Tech Week (MIT-Week) 2026 yang diselenggarakan oleh Universitas Mulawarman.',
+      en: 'Won second place in the Web Development competition at Mulawarman Informatics Tech Week (MIT-Week) 2026, organized by Universitas Mulawarman.',
+    },
+    role: 'Frontend & Backend Developer',
+    image: '/award/MIT-Week.png',
+    width: 1126,
+    height: 794,
+    alt: {
+      id: 'Sertifikat juara 2 Web Development MIT-Week 2026',
+      en: 'MIT-Week 2026 Web Development second-place certificate',
     },
   },
 ];

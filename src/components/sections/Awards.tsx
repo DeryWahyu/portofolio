@@ -27,16 +27,21 @@ export function Awards() {
                   src={award.image}
                   alt={award.alt[locale]}
                   fill
-                  sizes="(max-width: 767px) calc(100vw - 48px), 540px"
+                  sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 1023px) 46vw, 352px"
                   className={styles.image}
                 />
               </div>
 
               <div className={styles.content}>
-                <span className={styles.achievement}>
-                  <Trophy size={15} aria-hidden="true" />
-                  {award.achievement[locale]}
-                </span>
+                <div className={styles.badges}>
+                  <span className={styles.achievement}>
+                    <Trophy size={15} aria-hidden="true" />
+                    {award.achievement[locale]}
+                  </span>
+                  <span className={styles.level} data-level={award.level}>
+                    {t(`level.${award.level}`)}
+                  </span>
+                </div>
                 <h3 className={styles.title}>{award.title}</h3>
                 <p className={styles.description}>{award.description[locale]}</p>
 

@@ -76,6 +76,10 @@
   "awards": {
     "title": "Penghargaan",
     "subtitle": "Pencapaian dalam kompetisi dan pengembangan karya",
+    "level": {
+      "national": "Nasional",
+      "regional": "Regional"
+    },
     "role": "Peran saya",
     "view": "Lihat penghargaan",
     "close": "Tutup tampilan penghargaan",

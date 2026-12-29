@@ -76,6 +76,10 @@
   "awards": {
     "title": "Awards",
     "subtitle": "Achievements in competitions and project development",
+    "level": {
+      "national": "National",
+      "regional": "Regional"
+    },
     "role": "My role",
     "view": "View award",
     "close": "Close award preview",
